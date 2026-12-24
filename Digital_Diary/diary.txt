@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "date": "2026-12-23",
+        "title": "A Good Day",
+        "content": "Today was a really good day. I completed my tasks"
+    },
+    {
+        "id": 2,
+        "date": "2026-12-23",
+        "title": "Learning Python",
+        "content": "Today I learned about Python functions and loops.I practised writing code and improved myunderstanding of programming."
+    },
+    {
+        "id": 3,
+        "date": "2026-12-23",
+        "title": "College Life",
+        "content": "Had a great day at college. Met my friends,attended lectures and enjoyed spending timewith everyone."
+    },
+    {
+        "id": 4,
+        "date": "2026-12-23",
+        "title": "Weekend Plans",
+        "content": "I am planning to spend my weekend learningsomething new, completing my projects andwatching a few movies."
+    },
+    {
+        "id": 5,
+        "date": "2026-12-24",
+        "title": "Im VERY TIRED",
+        "content": "I WORK ALL DAY SO IM VERY BORED AND EXHAUSTED."
+    }
+]
